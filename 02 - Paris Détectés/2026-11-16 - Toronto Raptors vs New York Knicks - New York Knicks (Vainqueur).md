@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.598
 probabilite_reelle: 62.56
 ev_percent: -8.04
 mise_recommandee: 0.58
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.27
 type: pari
 id: 78f61a78b70b9d79f38eb7648eac1a08_h2h_new-york-knicks
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: 78f61a78b70b9d79f38eb7648eac1a08
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/safe]
+score_final: 108-112
+regle_le: 2026-11-18T11:31
 ---
 
 # 🛡️ SAFE — Toronto Raptors vs New York Knicks : New York Knicks
@@ -110,6 +112,9 @@ tags: [pari, basketball, profil/safe]
 
 ## Historique des cotes
 - 15/11 11:38 — Betclic **1.47** · fair 1.598 · EV -8.04 %
+
+> [!success] Réglé automatiquement le 18/11/2026 à 11:31
+> ✅ Gagné · score final 108-112 · profit **+0.27 €**
 
 ## Suivi
 

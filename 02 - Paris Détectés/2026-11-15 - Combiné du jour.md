@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.301
 probabilite_reelle: 43.45
 ev_percent: -21.8
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.4
 type: pari
 id: combo_20261115
 type_marche: combo
@@ -22,6 +22,9 @@ bankroll_reference: 5.81
 detecte_le: 2026-11-15T11:38
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, combine, profil/combine]
+score_final: 106-113 · 119-147 · 103-125
+regle_le: 2026-11-18T11:31
+cote_reglee: 1.797
 ---
 
 # 🧩 Combiné du jour — 15/11/2026
@@ -43,7 +46,8 @@ EV -21.8 % : les marges de chaque sélection se multiplient dans un combiné.
 
 ## Résultat
 
-En attente : réglé automatiquement par `auto_settle` (scores ESPN).
+> [!success] Réglé automatiquement le 18/11/2026 à 11:31
+> ✅ Gagné · score final 106-113 · 119-147 · 103-125 · profit **+0.40 €**
 
 ## Notes personnelles
 

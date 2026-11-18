@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.689
 probabilite_reelle: 59.2
 ev_percent: -5.87
 mise_recommandee: 0.58
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.34
 type: pari
 id: 29b8bbf05645162d89780189eed390c2_h2h_los-angeles-lakers
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: 29b8bbf05645162d89780189eed390c2
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/safe]
+score_final: 123-131
+regle_le: 2026-11-18T11:31
 ---
 
 # 🛡️ SAFE — Phoenix Suns vs Los Angeles Lakers : Los Angeles Lakers
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/safe]
 
 ## Historique des cotes
 - 15/11 11:38 — Betclic **1.59** · fair 1.689 · EV -5.87 %
+
+> [!success] Réglé automatiquement le 18/11/2026 à 11:31
+> ✅ Gagné · score final 123-131 · profit **+0.34 €**
 
 ## Suivi
 

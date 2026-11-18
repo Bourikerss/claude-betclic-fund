@@ -545,6 +545,30 @@
       "bet_id": "combo_20261115",
       "amount": -0.5,
       "balance": 4.15
+    },
+    {
+      "date": "2026-11-18T10:31:33Z",
+      "type": "GAIN",
+      "label": "Gain · Phoenix Suns vs Los Angeles Lakers · Los Angeles Lakers",
+      "bet_id": "29b8bbf05645162d89780189eed390c2_h2h_los-angeles-lakers",
+      "amount": 0.92,
+      "balance": 5.07
+    },
+    {
+      "date": "2026-11-18T10:31:33Z",
+      "type": "GAIN",
+      "label": "Gain · Toronto Raptors vs New York Knicks · New York Knicks",
+      "bet_id": "78f61a78b70b9d79f38eb7648eac1a08_h2h_new-york-knicks",
+      "amount": 0.85,
+      "balance": 5.92
+    },
+    {
+      "date": "2026-11-18T10:31:33Z",
+      "type": "GAIN",
+      "label": "Gain · Combiné du jour · 3 sélections",
+      "bet_id": "combo_20261115",
+      "amount": 0.9,
+      "balance": 6.82
     }
   ],
   "bets": {
@@ -2357,18 +2381,19 @@
           "selection": "Los Angeles Lakers",
           "odd": 1.59,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "123-131"
         }
       ],
       "stake": 0.58,
       "placed_at": "2026-11-15T10:38:29Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.92
+      "status": "GAGNE",
+      "payout": 0.92,
+      "profit": 0.34,
+      "settled_at": "2026-11-18T10:31:33Z",
+      "final_score": "123-131",
+      "potential_payout": 0.92,
+      "settled_odd": 1.59
     },
     "78f61a78b70b9d79f38eb7648eac1a08_h2h_new-york-knicks": {
       "id": "78f61a78b70b9d79f38eb7648eac1a08_h2h_new-york-knicks",
@@ -2405,18 +2430,19 @@
           "selection": "New York Knicks",
           "odd": 1.47,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "108-112"
         }
       ],
       "stake": 0.58,
       "placed_at": "2026-11-15T10:38:29Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.85
+      "status": "GAGNE",
+      "payout": 0.85,
+      "profit": 0.27,
+      "settled_at": "2026-11-18T10:31:33Z",
+      "final_score": "108-112",
+      "potential_payout": 0.85,
+      "settled_odd": 1.47
     },
     "combo_20261115": {
       "id": "combo_20261115",
@@ -2454,8 +2480,8 @@
           "odd": 1.28,
           "estimated": false,
           "headline": "Atlanta Hawks : 4V-3D à l'extérieur, forme VVVDD contre DDDDD pour Milwaukee Bucks",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "106-113"
         },
         {
           "event_id": "488c2bc1e099361f06015cf126f95fd6",
@@ -2474,8 +2500,8 @@
           "odd": 1.2,
           "estimated": false,
           "headline": "Houston Rockets : 3V-2D à l'extérieur, forme DDVVV contre DDDDD pour Washington Wizards",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "119-147"
         },
         {
           "event_id": "f8334b355cf9346d423fa9eb93b425f0",
@@ -2494,18 +2520,19 @@
           "odd": 1.17,
           "estimated": false,
           "headline": "Oklahoma City Thunder : 3V-5D à l'extérieur, forme VVDDD contre DDDDD pour Sacramento Kings",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "103-125"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-11-15T10:38:29Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.9
+      "status": "GAGNE",
+      "payout": 0.9,
+      "profit": 0.4,
+      "settled_at": "2026-11-18T10:31:33Z",
+      "final_score": "106-113 · 119-147 · 103-125",
+      "potential_payout": 0.9,
+      "settled_odd": 1.797
     }
   }
 }
