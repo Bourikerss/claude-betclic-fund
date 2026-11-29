@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.522
 probabilite_reelle: 65.7
 ev_percent: -7.27
 mise_recommandee: 0.68
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.25
 type: pari
 id: aaa86a483888836242da663a46957894_team_totals_le-mans-fc-over_+0.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_france_ligue_one
 event_id: aaa86a483888836242da663a46957894
 liens: ['[[Football]]', '[[Ligue 1]]']
 tags: [pari, football, profil/safe]
+score_final: 2-1
+regle_le: 2026-11-29T11:36
 ---
 
 # 🛡️ SAFE — Le Mans FC vs Lille : Le Mans FC : plus de 0.5 but
@@ -112,6 +114,9 @@ tags: [pari, football, profil/safe]
 
 ## Historique des cotes
 - 28/11 11:39 — Betclic ≈ 1.41 (estimée, minimum 1.37) · fair 1.522 · EV -7.27 %
+
+> [!success] Réglé automatiquement le 29/11/2026 à 11:36
+> ✅ Gagné · score final 2-1 · profit **+0.25 €**
 
 ## Suivi
 

@@ -601,6 +601,38 @@
       "bet_id": "combo_20261128",
       "amount": -0.5,
       "balance": 4.64
+    },
+    {
+      "date": "2026-11-29T10:36:27Z",
+      "type": "PERTE",
+      "label": "Perte · Paris Saint Germain vs Lorient · Lorient : plus de 0.5 but",
+      "bet_id": "12002f6f804a122db48271ff05be03c0_team_totals_lorient-over_+0.5",
+      "amount": 0.0,
+      "balance": 4.64
+    },
+    {
+      "date": "2026-11-29T10:36:27Z",
+      "type": "GAIN",
+      "label": "Gain · Angers vs RC Lens · Plus de 2.5 buts",
+      "bet_id": "24b99950496c624f7124922fc1bda8bd_totals_over_+2.5",
+      "amount": 0.9,
+      "balance": 5.54
+    },
+    {
+      "date": "2026-11-29T10:36:27Z",
+      "type": "GAIN",
+      "label": "Gain · Le Mans FC vs Lille · Le Mans FC : plus de 0.5 but",
+      "bet_id": "aaa86a483888836242da663a46957894_team_totals_le-mans-fc-over_+0.5",
+      "amount": 0.93,
+      "balance": 6.47
+    },
+    {
+      "date": "2026-11-29T10:36:27Z",
+      "type": "GAIN",
+      "label": "Gain · Combiné du jour · 2 sélections",
+      "bet_id": "combo_20261128",
+      "amount": 0.87,
+      "balance": 7.34
     }
   ],
   "bets": {
@@ -2601,18 +2633,19 @@
           "selection": "Lorient : plus de 0.5 but",
           "odd": 1.76,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "2-0"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-11-28T10:39:36Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.88
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-11-29T10:36:27Z",
+      "final_score": "2-0",
+      "potential_payout": 0.88,
+      "settled_odd": 1.76
     },
     "24b99950496c624f7124922fc1bda8bd_totals_over_+2.5": {
       "id": "24b99950496c624f7124922fc1bda8bd_totals_over_+2.5",
@@ -2649,18 +2682,19 @@
           "selection": "Plus de 2.5 buts",
           "odd": 1.8,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "2-5"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-11-28T10:39:36Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.9
+      "status": "GAGNE",
+      "payout": 0.9,
+      "profit": 0.4,
+      "settled_at": "2026-11-29T10:36:27Z",
+      "final_score": "2-5",
+      "potential_payout": 0.9,
+      "settled_odd": 1.8
     },
     "aaa86a483888836242da663a46957894_team_totals_le-mans-fc-over_+0.5": {
       "id": "aaa86a483888836242da663a46957894_team_totals_le-mans-fc-over_+0.5",
@@ -2697,18 +2731,19 @@
           "selection": "Le Mans FC : plus de 0.5 but",
           "odd": 1.37,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "2-1"
         }
       ],
       "stake": 0.68,
       "placed_at": "2026-11-28T10:39:36Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.93
+      "status": "GAGNE",
+      "payout": 0.93,
+      "profit": 0.25,
+      "settled_at": "2026-11-29T10:36:27Z",
+      "final_score": "2-1",
+      "potential_payout": 0.93,
+      "settled_odd": 1.37
     },
     "combo_20261128": {
       "id": "combo_20261128",
@@ -2746,8 +2781,8 @@
           "odd": 1.19,
           "estimated": true,
           "headline": "Différence par match : Brentford +0,8, Manchester United -0,6",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "0-4"
         },
         {
           "event_id": "40236ab976955345ebd1edb72abf6b22",
@@ -2766,18 +2801,19 @@
           "odd": 1.46,
           "estimated": true,
           "headline": "Différence par match : Elche CF -0,5, Atlético Madrid +0,9",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "2-3"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-11-28T10:39:36Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.87
+      "status": "GAGNE",
+      "payout": 0.87,
+      "profit": 0.37,
+      "settled_at": "2026-11-29T10:36:27Z",
+      "final_score": "0-4 · 2-3",
+      "potential_payout": 0.87,
+      "settled_odd": 1.737
     }
   }
 }

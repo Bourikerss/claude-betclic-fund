@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.948
 probabilite_reelle: 51.32
 ev_percent: -7.3
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: 12002f6f804a122db48271ff05be03c0_team_totals_lorient-over_+0.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_france_ligue_one
 event_id: 12002f6f804a122db48271ff05be03c0
 liens: ['[[Football]]', '[[Ligue 1]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: 2-0
+regle_le: 2026-11-29T11:36
 ---
 
 # 🎯 SWEET SPOT — Paris Saint Germain vs Lorient : Lorient : plus de 0.5 but
@@ -112,6 +114,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 28/11 11:39 — Betclic ≈ 1.81 (estimée, minimum 1.76) · fair 1.948 · EV -7.30 %
+
+> [!success] Réglé automatiquement le 29/11/2026 à 11:36
+> ❌ Perdu · score final 2-0 · profit **-0.50 €**
 
 ## Suivi
 

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.114
 probabilite_reelle: 47.31
 ev_percent: -17.67
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.37
 type: pari
 id: combo_20261128
 type_marche: combo
@@ -22,6 +22,9 @@ bankroll_reference: 6.82
 detecte_le: 2026-11-28T11:39
 liens: ['[[Football]]', '[[La Liga]]', '[[Premier League]]']
 tags: [pari, combine, profil/combine]
+score_final: 0-4 · 2-3
+regle_le: 2026-11-29T11:36
+cote_reglee: 1.737
 ---
 
 # 🧩 Combiné du jour — 28/11/2026
@@ -42,7 +45,8 @@ EV -17.7 % : les marges de chaque sélection se multiplient dans un combiné.
 
 ## Résultat
 
-En attente : réglé automatiquement par `auto_settle` (scores ESPN).
+> [!success] Réglé automatiquement le 29/11/2026 à 11:36
+> ✅ Gagné · score final 0-4 · 2-3 · profit **+0.37 €**
 
 ## Notes personnelles
 

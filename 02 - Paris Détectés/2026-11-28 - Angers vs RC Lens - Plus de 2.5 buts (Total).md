@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.994
 probabilite_reelle: 50.15
 ev_percent: -7.43
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.4
 type: pari
 id: 24b99950496c624f7124922fc1bda8bd_totals_over_+2.5
 type_marche: totals
@@ -37,6 +37,8 @@ sport_key: soccer_france_ligue_one
 event_id: 24b99950496c624f7124922fc1bda8bd
 liens: ['[[Football]]', '[[Ligue 1]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: 2-5
+regle_le: 2026-11-29T11:36
 ---
 
 # 🎯 SWEET SPOT — Angers vs RC Lens : Plus de 2.5 buts
@@ -112,6 +114,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 28/11 11:39 — Betclic ≈ 1.85 (estimée, minimum 1.8) · fair 1.994 · EV -7.43 %
+
+> [!success] Réglé automatiquement le 29/11/2026 à 11:36
+> ✅ Gagné · score final 2-5 · profit **+0.40 €**
 
 ## Suivi
 
