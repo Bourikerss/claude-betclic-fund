@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.559
 probabilite_reelle: 39.07
 ev_percent: -7.3
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: 550c0c298df8a95f8c64eba817ec8f55_dnb_werder-bremen
 type_marche: dnb
@@ -37,6 +37,8 @@ sport_key: soccer_germany_bundesliga
 event_id: 550c0c298df8a95f8c64eba817ec8f55
 liens: ['[[Football]]', '[[Bundesliga]]']
 tags: [pari, football, profil/audacieux]
+score_final: 2-1
+regle_le: 2026-12-06T11:32
 ---
 
 # 🔥 AUDACIEUX — Eintracht Frankfurt vs Werder Bremen : Werder Bremen (remboursé si nul)
@@ -112,6 +114,9 @@ tags: [pari, football, profil/audacieux]
 
 ## Historique des cotes
 - 05/12 11:43 — Betclic ≈ 2.37 (estimée, minimum 2.31) · fair 2.559 · EV -7.30 %
+
+> [!success] Réglé automatiquement le 06/12/2026 à 11:32
+> ❌ Perdu · score final 2-1 · profit **-0.50 €**
 
 ## Suivi
 

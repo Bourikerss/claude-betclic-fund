@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.732
 probabilite_reelle: 36.61
 ev_percent: -7.25
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: fead8c029f933d58e55e0bd36236e87e_team_totals_coventry-city-over_+1.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_epl
 event_id: fead8c029f933d58e55e0bd36236e87e
 liens: ['[[Football]]', '[[Premier League]]']
 tags: [pari, football, profil/audacieux]
+score_final: 3-1
+regle_le: 2026-12-06T11:32
 ---
 
 # 🔥 AUDACIEUX — Manchester United vs Coventry City : Coventry City : plus de 1.5 buts
@@ -112,6 +114,9 @@ tags: [pari, football, profil/audacieux]
 
 ## Historique des cotes
 - 05/12 11:43 — Betclic ≈ 2.53 (estimée, minimum 2.46) · fair 2.732 · EV -7.25 %
+
+> [!success] Réglé automatiquement le 06/12/2026 à 11:32
+> ❌ Perdu · score final 3-1 · profit **-0.50 €**
 
 ## Suivi
 

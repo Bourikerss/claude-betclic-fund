@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.967
 probabilite_reelle: 50.84
 ev_percent: -7.16
 mise_recommandee: 0.51
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.4
 type: pari
 id: d9b748c2294aa4a1c25edef3545c3dc1_team_totals_ipswich-town-over_+0.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_epl
 event_id: d9b748c2294aa4a1c25edef3545c3dc1
 liens: ['[[Football]]', '[[Premier League]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: 2-1
+regle_le: 2026-12-06T11:32
 ---
 
 # 🎯 SWEET SPOT — Leeds United vs Ipswich Town : Ipswich Town : plus de 0.5 but
@@ -112,6 +114,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 05/12 11:43 — Betclic ≈ 1.83 (estimée, minimum 1.78) · fair 1.967 · EV -7.16 %
+
+> [!success] Réglé automatiquement le 06/12/2026 à 11:32
+> ✅ Gagné · score final 2-1 · profit **+0.40 €**
 
 ## Suivi
 
