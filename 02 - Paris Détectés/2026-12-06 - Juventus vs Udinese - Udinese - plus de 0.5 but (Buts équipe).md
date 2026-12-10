@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.948
 probabilite_reelle: 51.32
 ev_percent: -7.18
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: REMBOURSE
+profit: 0.0
 type: pari
 id: 7c5bfc26c8bcf7406d9ef8aa7dda19f1_team_totals_udinese-over_+0.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_italy_serie_a
 event_id: 7c5bfc26c8bcf7406d9ef8aa7dda19f1
 liens: ['[[Football]]', '[[Serie A]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: match introuvable
+regle_le: 2026-12-10T11:42
 ---
 
 # 🎯 SWEET SPOT — Juventus vs Udinese : Udinese : plus de 0.5 but
@@ -112,6 +114,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 06/12 11:32 — Betclic ≈ 1.81 (estimée, minimum 1.76) · fair 1.948 · EV -7.18 %
+
+> [!success] Réglé automatiquement le 10/12/2026 à 11:42
+> ↩️ Remboursé · score final match introuvable · profit **+0.00 €**
 
 ## Suivi
 

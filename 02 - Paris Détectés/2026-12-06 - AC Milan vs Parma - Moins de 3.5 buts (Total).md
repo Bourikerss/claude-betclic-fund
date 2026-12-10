@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.957
 probabilite_reelle: 51.1
 ev_percent: -7.45
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: REMBOURSE
+profit: 0.0
 type: pari
 id: c392b1fa1b32963c5daf3a415a0dfc2a_totals_under_+3.5
 type_marche: totals
@@ -37,6 +37,8 @@ sport_key: soccer_italy_serie_a
 event_id: c392b1fa1b32963c5daf3a415a0dfc2a
 liens: ['[[Football]]', '[[Serie A]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: match introuvable
+regle_le: 2026-12-10T11:42
 ---
 
 # 🎯 SWEET SPOT — AC Milan vs Parma : Moins de 3.5 buts
@@ -112,6 +114,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 06/12 11:32 — Betclic ≈ 1.81 (estimée, minimum 1.77) · fair 1.957 · EV -7.45 %
+
+> [!success] Réglé automatiquement le 10/12/2026 à 11:42
+> ↩️ Remboursé · score final match introuvable · profit **+0.00 €**
 
 ## Suivi
 

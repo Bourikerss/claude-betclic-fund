@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.204
 probabilite_reelle: 45.37
 ev_percent: -18.78
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: REMBOURSE
+profit: 0.0
 type: pari
 id: combo_20261206
 type_marche: combo
@@ -22,6 +22,8 @@ bankroll_reference: 7.09
 detecte_le: 2026-12-06T11:32
 liens: ['[[Basketball]]', '[[Football]]', '[[NBA]]', '[[Serie A]]']
 tags: [pari, combine, profil/combine]
+score_final: match introuvable · match introuvable · match introuvable
+regle_le: 2026-12-10T11:42
 ---
 
 # 🧩 Combiné du jour — 06/12/2026
@@ -43,7 +45,8 @@ EV -18.8 % : les marges de chaque sélection se multiplient dans un combiné.
 
 ## Résultat
 
-En attente : réglé automatiquement par `auto_settle` (scores ESPN).
+> [!success] Réglé automatiquement le 10/12/2026 à 11:42
+> ↩️ Remboursé · score final match introuvable · match introuvable · match introuvable · profit **+0.00 €**
 
 ## Notes personnelles
 

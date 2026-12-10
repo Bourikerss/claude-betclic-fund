@@ -729,6 +729,38 @@
       "bet_id": "combo_20261206",
       "amount": -0.5,
       "balance": 5.09
+    },
+    {
+      "date": "2026-12-10T10:42:14Z",
+      "type": "REMBOURSEMENT",
+      "label": "Remboursement · Juventus vs Udinese · Udinese : plus de 0.5 but",
+      "bet_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1_team_totals_udinese-over_+0.5",
+      "amount": 0.5,
+      "balance": 5.59
+    },
+    {
+      "date": "2026-12-10T10:42:14Z",
+      "type": "REMBOURSEMENT",
+      "label": "Remboursement · Rennes vs Brest · Brest (remboursé si nul)",
+      "bet_id": "3160c4ebce077755037d4ff63025fca5_dnb_brest",
+      "amount": 0.5,
+      "balance": 6.09
+    },
+    {
+      "date": "2026-12-10T10:42:14Z",
+      "type": "REMBOURSEMENT",
+      "label": "Remboursement · AC Milan vs Parma · Moins de 3.5 buts",
+      "bet_id": "c392b1fa1b32963c5daf3a415a0dfc2a_totals_under_+3.5",
+      "amount": 0.5,
+      "balance": 6.59
+    },
+    {
+      "date": "2026-12-10T10:42:14Z",
+      "type": "REMBOURSEMENT",
+      "label": "Remboursement · Combiné du jour · 3 sélections",
+      "bet_id": "combo_20261206",
+      "amount": 0.5,
+      "balance": 7.09
     }
   ],
   "bets": {
@@ -3183,18 +3215,19 @@
           "selection": "Udinese : plus de 0.5 but",
           "odd": 1.76,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "REMBOURSE",
+          "final_score": "match introuvable"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-06T10:32:43Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.88
+      "status": "REMBOURSE",
+      "payout": 0.5,
+      "profit": 0.0,
+      "settled_at": "2026-12-10T10:42:14Z",
+      "final_score": "match introuvable",
+      "potential_payout": 0.88,
+      "settled_odd": 1.76
     },
     "3160c4ebce077755037d4ff63025fca5_dnb_brest": {
       "id": "3160c4ebce077755037d4ff63025fca5_dnb_brest",
@@ -3231,18 +3264,19 @@
           "selection": "Brest (remboursé si nul)",
           "odd": 2.44,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "REMBOURSE",
+          "final_score": "match introuvable"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-06T10:32:43Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 1.22
+      "status": "REMBOURSE",
+      "payout": 0.5,
+      "profit": 0.0,
+      "settled_at": "2026-12-10T10:42:14Z",
+      "final_score": "match introuvable",
+      "potential_payout": 1.22,
+      "settled_odd": 2.44
     },
     "c392b1fa1b32963c5daf3a415a0dfc2a_totals_under_+3.5": {
       "id": "c392b1fa1b32963c5daf3a415a0dfc2a_totals_under_+3.5",
@@ -3279,18 +3313,19 @@
           "selection": "Moins de 3.5 buts",
           "odd": 1.77,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "REMBOURSE",
+          "final_score": "match introuvable"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-06T10:32:43Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.89
+      "status": "REMBOURSE",
+      "payout": 0.5,
+      "profit": 0.0,
+      "settled_at": "2026-12-10T10:42:14Z",
+      "final_score": "match introuvable",
+      "potential_payout": 0.89,
+      "settled_odd": 1.77
     },
     "combo_20261206": {
       "id": "combo_20261206",
@@ -3328,8 +3363,8 @@
           "odd": 1.2,
           "estimated": false,
           "headline": "Houston Rockets : 12V-1D à domicile, forme VVVVV contre DDDDV pour Phoenix Suns",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "REMBOURSE",
+          "final_score": "match introuvable"
         },
         {
           "event_id": "388c70bbc3bc49af4a2245b4caebd730",
@@ -3348,8 +3383,8 @@
           "odd": 1.15,
           "estimated": true,
           "headline": "Genoa marque 1,2 buts/match, Torino en encaisse 1,6",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "REMBOURSE",
+          "final_score": "match introuvable"
         },
         {
           "event_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
@@ -3368,18 +3403,19 @@
           "odd": 1.3,
           "estimated": false,
           "headline": "Minnesota Timberwolves : 9V-4D à domicile, forme VDVVV contre DDDVD pour Los Angeles Clippers",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "REMBOURSE",
+          "final_score": "match introuvable"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-06T10:32:43Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.9
+      "status": "REMBOURSE",
+      "payout": 0.5,
+      "profit": 0.0,
+      "settled_at": "2026-12-10T10:42:14Z",
+      "final_score": "match introuvable · match introuvable · match introuvable",
+      "potential_payout": 0.9,
+      "settled_odd": 1.79
     }
   }
 }

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.707
 probabilite_reelle: 36.94
 ev_percent: -7.49
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: REMBOURSE
+profit: 0.0
 type: pari
 id: 3160c4ebce077755037d4ff63025fca5_dnb_brest
 type_marche: dnb
@@ -37,6 +37,8 @@ sport_key: soccer_france_ligue_one
 event_id: 3160c4ebce077755037d4ff63025fca5
 liens: ['[[Football]]', '[[Ligue 1]]']
 tags: [pari, football, profil/audacieux]
+score_final: match introuvable
+regle_le: 2026-12-10T11:42
 ---
 
 # 🔥 AUDACIEUX — Rennes vs Brest : Brest (remboursé si nul)
@@ -112,6 +114,9 @@ tags: [pari, football, profil/audacieux]
 
 ## Historique des cotes
 - 06/12 11:32 — Betclic ≈ 2.50 (estimée, minimum 2.44) · fair 2.707 · EV -7.49 %
+
+> [!success] Réglé automatiquement le 10/12/2026 à 11:42
+> ↩️ Remboursé · score final match introuvable · profit **+0.00 €**
 
 ## Suivi
 
