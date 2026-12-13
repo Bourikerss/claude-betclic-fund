@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.496
 probabilite_reelle: 66.85
 ev_percent: -5.7
 mise_recommandee: 0.71
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.25
 type: pari
 id: 0ee7d2de961840b4b4d87dbb1ba3655f_double_chance_x2
 type_marche: double_chance
@@ -37,6 +37,8 @@ sport_key: soccer_germany_bundesliga
 event_id: 0ee7d2de961840b4b4d87dbb1ba3655f
 liens: ['[[Football]]', '[[Bundesliga]]']
 tags: [pari, football, profil/safe]
+score_final: 2-2
+regle_le: 2026-12-13T11:42
 ---
 
 # 🛡️ SAFE — Borussia Monchengladbach vs Eintracht Frankfurt : Nul ou Eintracht Frankfurt
@@ -112,6 +114,9 @@ tags: [pari, football, profil/safe]
 
 ## Historique des cotes
 - 12/12 11:42 — Betclic ≈ 1.41 (estimée, minimum 1.35) · fair 1.496 · EV -5.70 %
+
+> [!success] Réglé automatiquement le 13/12/2026 à 11:42
+> ✅ Gagné · score final 2-2 · profit **+0.25 €**
 
 ## Suivi
 

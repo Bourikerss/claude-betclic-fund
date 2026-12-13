@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.606
 probabilite_reelle: 38.38
 ev_percent: -5.49
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.68
 type: pari
 id: 6f104e29ae14ebba34d3b1059afbb51b_team_totals_chelsea-over_+1.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_epl
 event_id: 6f104e29ae14ebba34d3b1059afbb51b
 liens: ['[[Football]]', '[[Premier League]]']
 tags: [pari, football, profil/audacieux]
+score_final: 3-3
+regle_le: 2026-12-13T11:42
 ---
 
 # 🔥 AUDACIEUX — Manchester City vs Chelsea : Chelsea : plus de 1.5 buts
@@ -112,6 +114,9 @@ tags: [pari, football, profil/audacieux]
 
 ## Historique des cotes
 - 12/12 11:42 — Betclic ≈ 2.46 (estimée, minimum 2.35) · fair 2.606 · EV -5.49 %
+
+> [!success] Réglé automatiquement le 13/12/2026 à 11:42
+> ✅ Gagné · score final 3-3 · profit **+0.68 €**
 
 ## Suivi
 

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.329
 probabilite_reelle: 42.93
 ev_percent: -26.59
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: combo_20261212
 type_marche: combo
@@ -22,6 +22,8 @@ bankroll_reference: 7.09
 detecte_le: 2026-12-12T11:42
 liens: ['[[Bundesliga]]', '[[Football]]', '[[Premier League]]']
 tags: [pari, combine, profil/combine]
+score_final: 0-3 · 0-0 · 4-2
+regle_le: 2026-12-13T11:42
 ---
 
 # 🧩 Combiné du jour — 12/12/2026
@@ -43,7 +45,8 @@ EV -26.6 % : les marges de chaque sélection se multiplient dans un combiné.
 
 ## Résultat
 
-En attente : réglé automatiquement par `auto_settle` (scores ESPN).
+> [!success] Réglé automatiquement le 13/12/2026 à 11:42
+> ❌ Perdu · score final 0-3 · 0-0 · 4-2 · profit **-0.50 €**
 
 ## Notes personnelles
 
