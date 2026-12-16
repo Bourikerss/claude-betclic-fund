@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.01
 probabilite_reelle: 49.75
 ev_percent: -15.42
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.35
 type: pari
 id: combo_20261213
 type_marche: combo
@@ -22,6 +22,9 @@ bankroll_reference: 7.02
 detecte_le: 2026-12-13T11:42
 liens: ['[[Basketball]]', '[[Football]]', '[[NBA]]', '[[Premier League]]']
 tags: [pari, combine, profil/combine]
+score_final: 2-1 · 111-106
+regle_le: 2026-12-16T11:30
+cote_reglee: 1.699
 ---
 
 # 🧩 Combiné du jour — 13/12/2026
@@ -42,7 +45,8 @@ EV -15.4 % : les marges de chaque sélection se multiplient dans un combiné.
 
 ## Résultat
 
-En attente : réglé automatiquement par `auto_settle` (scores ESPN).
+> [!success] Réglé automatiquement le 16/12/2026 à 11:30
+> ✅ Gagné · score final 2-1 · 111-106 · profit **+0.35 €**
 
 ## Notes personnelles
 

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.514
 probabilite_reelle: 66.04
 ev_percent: -5.68
 mise_recommandee: 0.7
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.7
 type: pari
 id: df7807df6be2c01cc46b590122c1cd7c_team_totals_coventry-city-over_+0.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_epl
 event_id: df7807df6be2c01cc46b590122c1cd7c
 liens: ['[[Football]]', '[[Premier League]]']
 tags: [pari, football, profil/safe]
+score_final: 0-6
+regle_le: 2026-12-16T11:30
 ---
 
 # 🛡️ SAFE — Coventry City vs Aston Villa : Coventry City : plus de 0.5 but
@@ -112,6 +114,9 @@ tags: [pari, football, profil/safe]
 
 ## Historique des cotes
 - 13/12 11:42 — Betclic ≈ 1.43 (estimée, minimum 1.37) · fair 1.514 · EV -5.68 %
+
+> [!success] Réglé automatiquement le 16/12/2026 à 11:30
+> ❌ Perdu · score final 0-6 · profit **-0.70 €**
 
 ## Suivi
 

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.941
 probabilite_reelle: 51.52
 ev_percent: -5.5
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: 4ca33aecfb8b326b3972b8d72f3ee179_btts_no
 type_marche: btts
@@ -37,6 +37,8 @@ sport_key: soccer_epl
 event_id: 4ca33aecfb8b326b3972b8d72f3ee179
 liens: ['[[Football]]', '[[Premier League]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: 2-1
+regle_le: 2026-12-16T11:30
 ---
 
 # 🎯 SWEET SPOT — Brighton and Hove Albion vs Everton : Les 2 équipes marquent : Non
@@ -112,6 +114,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 13/12 11:42 — Betclic ≈ 1.83 (estimée, minimum 1.75) · fair 1.941 · EV -5.50 %
+
+> [!success] Réglé automatiquement le 16/12/2026 à 11:30
+> ❌ Perdu · score final 2-1 · profit **-0.50 €**
 
 ## Suivi
 

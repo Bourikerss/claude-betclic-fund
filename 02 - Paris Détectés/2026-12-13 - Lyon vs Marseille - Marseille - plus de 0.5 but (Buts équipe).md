@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.484
 probabilite_reelle: 67.37
 ev_percent: -5.58
 mise_recommandee: 0.7
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.24
 type: pari
 id: db66ca98c55cc867b1bec7b9522dd070_team_totals_marseille-over_+0.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_france_ligue_one
 event_id: db66ca98c55cc867b1bec7b9522dd070
 liens: ['[[Football]]', '[[Ligue 1]]']
 tags: [pari, football, profil/safe]
+score_final: 1-2
+regle_le: 2026-12-16T11:30
 ---
 
 # 🛡️ SAFE — Lyon vs Marseille : Marseille : plus de 0.5 but
@@ -111,6 +113,9 @@ tags: [pari, football, profil/safe]
 
 ## Historique des cotes
 - 13/12 11:42 — Betclic ≈ 1.40 (estimée, minimum 1.34) · fair 1.484 · EV -5.58 %
+
+> [!success] Réglé automatiquement le 16/12/2026 à 11:30
+> ✅ Gagné · score final 1-2 · profit **+0.24 €**
 
 ## Suivi
 

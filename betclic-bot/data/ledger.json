@@ -857,6 +857,62 @@
       "bet_id": "combo_20261213",
       "amount": -0.5,
       "balance": 4.62
+    },
+    {
+      "date": "2026-12-16T10:30:04Z",
+      "type": "GAIN",
+      "label": "Gain · Lyon vs Marseille · Marseille : plus de 0.5 but",
+      "bet_id": "db66ca98c55cc867b1bec7b9522dd070_team_totals_marseille-over_+0.5",
+      "amount": 0.94,
+      "balance": 5.56
+    },
+    {
+      "date": "2026-12-16T10:30:04Z",
+      "type": "PERTE",
+      "label": "Perte · Brighton and Hove Albion vs Everton · Les 2 équipes marquent : Non",
+      "bet_id": "4ca33aecfb8b326b3972b8d72f3ee179_btts_no",
+      "amount": 0.0,
+      "balance": 5.56
+    },
+    {
+      "date": "2026-12-16T10:30:04Z",
+      "type": "PERTE",
+      "label": "Perte · Coventry City vs Aston Villa · Coventry City : plus de 0.5 but",
+      "bet_id": "df7807df6be2c01cc46b590122c1cd7c_team_totals_coventry-city-over_+0.5",
+      "amount": 0.0,
+      "balance": 5.56
+    },
+    {
+      "date": "2026-12-16T10:30:04Z",
+      "type": "GAIN",
+      "label": "Gain · Combiné du jour · 2 sélections",
+      "bet_id": "combo_20261213",
+      "amount": 0.85,
+      "balance": 6.41
+    },
+    {
+      "date": "2026-12-16T10:30:04Z",
+      "type": "MISE",
+      "label": "Mise · Detroit Pistons vs Phoenix Suns · Detroit Pistons",
+      "bet_id": "2d35573021ca035b35bd0414818bedd9_h2h_detroit-pistons",
+      "amount": -0.64,
+      "balance": 5.77
+    },
+    {
+      "date": "2026-12-16T10:30:04Z",
+      "type": "MISE",
+      "label": "Mise · Indiana Pacers vs Golden State Warriors · Indiana Pacers",
+      "bet_id": "acd153129308ebf0636ee9f5f501fb72_h2h_indiana-pacers",
+      "amount": -0.5,
+      "balance": 5.27
+    },
+    {
+      "date": "2026-12-16T10:30:04Z",
+      "type": "MISE",
+      "label": "Mise · Orlando Magic vs Cleveland Cavaliers · Orlando Magic",
+      "bet_id": "f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic",
+      "amount": -0.64,
+      "balance": 4.63
     }
   ],
   "bets": {
@@ -3785,18 +3841,19 @@
           "selection": "Marseille : plus de 0.5 but",
           "odd": 1.34,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "1-2"
         }
       ],
       "stake": 0.7,
       "placed_at": "2026-12-13T10:42:37Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.94
+      "status": "GAGNE",
+      "payout": 0.94,
+      "profit": 0.24,
+      "settled_at": "2026-12-16T10:30:04Z",
+      "final_score": "1-2",
+      "potential_payout": 0.94,
+      "settled_odd": 1.34
     },
     "4ca33aecfb8b326b3972b8d72f3ee179_btts_no": {
       "id": "4ca33aecfb8b326b3972b8d72f3ee179_btts_no",
@@ -3833,18 +3890,19 @@
           "selection": "Les 2 équipes marquent : Non",
           "odd": 1.75,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "2-1"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-13T10:42:37Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.88
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-12-16T10:30:04Z",
+      "final_score": "2-1",
+      "potential_payout": 0.88,
+      "settled_odd": 1.75
     },
     "df7807df6be2c01cc46b590122c1cd7c_team_totals_coventry-city-over_+0.5": {
       "id": "df7807df6be2c01cc46b590122c1cd7c_team_totals_coventry-city-over_+0.5",
@@ -3881,18 +3939,19 @@
           "selection": "Coventry City : plus de 0.5 but",
           "odd": 1.37,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "0-6"
         }
       ],
       "stake": 0.7,
       "placed_at": "2026-12-13T10:42:37Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.96
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.7,
+      "settled_at": "2026-12-16T10:30:04Z",
+      "final_score": "0-6",
+      "potential_payout": 0.96,
+      "settled_odd": 1.37
     },
     "combo_20261213": {
       "id": "combo_20261213",
@@ -3930,8 +3989,8 @@
           "odd": 1.24,
           "estimated": true,
           "headline": "Différence par match : Crystal Palace -0,7, Manchester United -0,6",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "2-1"
         },
         {
           "event_id": "ad23131e87eabaccf5cc629e9f93d8e3",
@@ -3950,18 +4009,163 @@
           "odd": 1.37,
           "estimated": false,
           "headline": "San Antonio Spurs : 10V-3D à domicile, forme DVVVD contre DVDDD pour Los Angeles Clippers",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "111-106"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-13T10:42:37Z",
+      "status": "GAGNE",
+      "payout": 0.85,
+      "profit": 0.35,
+      "settled_at": "2026-12-16T10:30:04Z",
+      "final_score": "2-1 · 111-106",
+      "potential_payout": 0.85,
+      "settled_odd": 1.699
+    },
+    "2d35573021ca035b35bd0414818bedd9_h2h_detroit-pistons": {
+      "id": "2d35573021ca035b35bd0414818bedd9_h2h_detroit-pistons",
+      "kind": "SIMPLE",
+      "label": "Detroit Pistons vs Phoenix Suns · Detroit Pistons",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Detroit Pistons vs Phoenix Suns",
+      "kickoff": "2026-12-17T00:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Detroit Pistons",
+      "odd": 1.49,
+      "estimated": false,
+      "profile": "SAFE",
+      "score": 48,
+      "fair_prob": 0.643,
+      "ev": -0.0419,
+      "headline": "Detroit Pistons : 6V-6D à domicile, forme VDVDD contre VDDDV pour Phoenix Suns",
+      "legs": [
+        {
+          "event_id": "2d35573021ca035b35bd0414818bedd9",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Detroit Pistons",
+          "away": "Phoenix Suns",
+          "match": "Detroit Pistons vs Phoenix Suns",
+          "kickoff": "2026-12-17T00:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Detroit Pistons",
+          "point": null,
+          "selection": "Detroit Pistons",
+          "odd": 1.49,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.64,
+      "placed_at": "2026-12-16T10:30:04Z",
       "status": "EN_ATTENTE",
       "payout": null,
       "profit": null,
       "settled_at": null,
       "final_score": null,
-      "potential_payout": 0.85
+      "potential_payout": 0.95
+    },
+    "acd153129308ebf0636ee9f5f501fb72_h2h_indiana-pacers": {
+      "id": "acd153129308ebf0636ee9f5f501fb72_h2h_indiana-pacers",
+      "kind": "SIMPLE",
+      "label": "Indiana Pacers vs Golden State Warriors · Indiana Pacers",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Indiana Pacers vs Golden State Warriors",
+      "kickoff": "2026-12-17T00:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Indiana Pacers",
+      "odd": 1.8,
+      "estimated": false,
+      "profile": "SWEET_SPOT",
+      "score": 45,
+      "fair_prob": 0.509,
+      "ev": -0.0838,
+      "headline": "Indiana Pacers : 5V-7D à domicile, forme VVVDV contre DVVVD pour Golden State Warriors",
+      "legs": [
+        {
+          "event_id": "acd153129308ebf0636ee9f5f501fb72",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Indiana Pacers",
+          "away": "Golden State Warriors",
+          "match": "Indiana Pacers vs Golden State Warriors",
+          "kickoff": "2026-12-17T00:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Indiana Pacers",
+          "point": null,
+          "selection": "Indiana Pacers",
+          "odd": 1.8,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-16T10:30:04Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 0.9
+    },
+    "f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic": {
+      "id": "f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic",
+      "kind": "SIMPLE",
+      "label": "Orlando Magic vs Cleveland Cavaliers · Orlando Magic",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Orlando Magic vs Cleveland Cavaliers",
+      "kickoff": "2026-12-17T00:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Orlando Magic",
+      "odd": 1.61,
+      "estimated": false,
+      "profile": "SAFE",
+      "score": 43,
+      "fair_prob": 0.5955,
+      "ev": -0.0412,
+      "headline": "Orlando Magic : 2V-7D à domicile, forme VVDVV contre VDDDD pour Cleveland Cavaliers",
+      "legs": [
+        {
+          "event_id": "f1c980f857dd11d640f972dc5a5f09e3",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Orlando Magic",
+          "away": "Cleveland Cavaliers",
+          "match": "Orlando Magic vs Cleveland Cavaliers",
+          "kickoff": "2026-12-17T00:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Orlando Magic",
+          "point": null,
+          "selection": "Orlando Magic",
+          "odd": 1.61,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.64,
+      "placed_at": "2026-12-16T10:30:04Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 1.03
     }
   }
 }
