@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.965
 probabilite_reelle: 50.9
 ev_percent: -8.38
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.4
 type: pari
 id: acd153129308ebf0636ee9f5f501fb72_h2h_indiana-pacers
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: acd153129308ebf0636ee9f5f501fb72
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 129-106
+regle_le: 2026-12-17T11:30
 ---
 
 # 🎯 SWEET SPOT — Indiana Pacers vs Golden State Warriors : Indiana Pacers
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 16/12 11:30 — Betclic **1.8** · fair 1.965 · EV -8.38 %
+
+> [!success] Réglé automatiquement le 17/12/2026 à 11:30
+> ✅ Gagné · score final 129-106 · profit **+0.40 €**
 
 ## Suivi
 

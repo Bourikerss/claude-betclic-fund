@@ -913,6 +913,54 @@
       "bet_id": "f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic",
       "amount": -0.64,
       "balance": 4.63
+    },
+    {
+      "date": "2026-12-17T10:30:05Z",
+      "type": "PERTE",
+      "label": "Perte · Detroit Pistons vs Phoenix Suns · Detroit Pistons",
+      "bet_id": "2d35573021ca035b35bd0414818bedd9_h2h_detroit-pistons",
+      "amount": 0.0,
+      "balance": 4.63
+    },
+    {
+      "date": "2026-12-17T10:30:05Z",
+      "type": "GAIN",
+      "label": "Gain · Indiana Pacers vs Golden State Warriors · Indiana Pacers",
+      "bet_id": "acd153129308ebf0636ee9f5f501fb72_h2h_indiana-pacers",
+      "amount": 0.9,
+      "balance": 5.53
+    },
+    {
+      "date": "2026-12-17T10:30:05Z",
+      "type": "PERTE",
+      "label": "Perte · Orlando Magic vs Cleveland Cavaliers · Orlando Magic",
+      "bet_id": "f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic",
+      "amount": 0.0,
+      "balance": 5.53
+    },
+    {
+      "date": "2026-12-17T10:30:05Z",
+      "type": "MISE",
+      "label": "Mise · Denver Nuggets vs Atlanta Hawks · Atlanta Hawks",
+      "bet_id": "1dd29cca19d34e7c3ce46c2f17be593f_h2h_atlanta-hawks",
+      "amount": -0.5,
+      "balance": 5.03
+    },
+    {
+      "date": "2026-12-17T10:30:05Z",
+      "type": "MISE",
+      "label": "Mise · Indiana Pacers vs Portland Trail Blazers · Indiana Pacers",
+      "bet_id": "e70266663a38061d0040939fdb73dfbf_h2h_indiana-pacers",
+      "amount": -0.5,
+      "balance": 4.53
+    },
+    {
+      "date": "2026-12-17T10:30:05Z",
+      "type": "MISE",
+      "label": "Mise · Philadelphia 76ers vs Dallas Mavericks · Dallas Mavericks",
+      "bet_id": "bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks",
+      "amount": -0.5,
+      "balance": 4.03
     }
   ],
   "bets": {
@@ -4058,18 +4106,19 @@
           "selection": "Detroit Pistons",
           "odd": 1.49,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "108-120"
         }
       ],
       "stake": 0.64,
       "placed_at": "2026-12-16T10:30:04Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.95
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.64,
+      "settled_at": "2026-12-17T10:30:05Z",
+      "final_score": "108-120",
+      "potential_payout": 0.95,
+      "settled_odd": 1.49
     },
     "acd153129308ebf0636ee9f5f501fb72_h2h_indiana-pacers": {
       "id": "acd153129308ebf0636ee9f5f501fb72_h2h_indiana-pacers",
@@ -4106,18 +4155,19 @@
           "selection": "Indiana Pacers",
           "odd": 1.8,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "129-106"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-16T10:30:04Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.9
+      "status": "GAGNE",
+      "payout": 0.9,
+      "profit": 0.4,
+      "settled_at": "2026-12-17T10:30:05Z",
+      "final_score": "129-106",
+      "potential_payout": 0.9,
+      "settled_odd": 1.8
     },
     "f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic": {
       "id": "f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic",
@@ -4154,18 +4204,163 @@
           "selection": "Orlando Magic",
           "odd": 1.61,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "112-130"
         }
       ],
       "stake": 0.64,
       "placed_at": "2026-12-16T10:30:04Z",
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.64,
+      "settled_at": "2026-12-17T10:30:05Z",
+      "final_score": "112-130",
+      "potential_payout": 1.03,
+      "settled_odd": 1.61
+    },
+    "1dd29cca19d34e7c3ce46c2f17be593f_h2h_atlanta-hawks": {
+      "id": "1dd29cca19d34e7c3ce46c2f17be593f_h2h_atlanta-hawks",
+      "kind": "SIMPLE",
+      "label": "Denver Nuggets vs Atlanta Hawks · Atlanta Hawks",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Denver Nuggets vs Atlanta Hawks",
+      "kickoff": "2026-12-18T02:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Atlanta Hawks",
+      "odd": 2.53,
+      "estimated": false,
+      "profile": "AUDACIEUX",
+      "score": 58,
+      "fair_prob": 0.3811,
+      "ev": -0.0359,
+      "headline": "Atlanta Hawks : 9V-5D à l'extérieur, forme DVDVD contre DVDVV pour Denver Nuggets",
+      "legs": [
+        {
+          "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Denver Nuggets",
+          "away": "Atlanta Hawks",
+          "match": "Denver Nuggets vs Atlanta Hawks",
+          "kickoff": "2026-12-18T02:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Atlanta Hawks",
+          "point": null,
+          "selection": "Atlanta Hawks",
+          "odd": 2.53,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-17T10:30:05Z",
       "status": "EN_ATTENTE",
       "payout": null,
       "profit": null,
       "settled_at": null,
       "final_score": null,
-      "potential_payout": 1.03
+      "potential_payout": 1.26
+    },
+    "e70266663a38061d0040939fdb73dfbf_h2h_indiana-pacers": {
+      "id": "e70266663a38061d0040939fdb73dfbf_h2h_indiana-pacers",
+      "kind": "SIMPLE",
+      "label": "Indiana Pacers vs Portland Trail Blazers · Indiana Pacers",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Indiana Pacers vs Portland Trail Blazers",
+      "kickoff": "2026-12-18T00:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Indiana Pacers",
+      "odd": 2.05,
+      "estimated": false,
+      "profile": "SWEET_SPOT",
+      "score": 33,
+      "fair_prob": 0.4478,
+      "ev": -0.0819,
+      "headline": "Indiana Pacers : 5V-7D à domicile, forme VVVDV contre VDDDD pour Portland Trail Blazers",
+      "legs": [
+        {
+          "event_id": "e70266663a38061d0040939fdb73dfbf",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Indiana Pacers",
+          "away": "Portland Trail Blazers",
+          "match": "Indiana Pacers vs Portland Trail Blazers",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Indiana Pacers",
+          "point": null,
+          "selection": "Indiana Pacers",
+          "odd": 2.05,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-17T10:30:05Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 1.02
+    },
+    "bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks": {
+      "id": "bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks",
+      "kind": "SIMPLE",
+      "label": "Philadelphia 76ers vs Dallas Mavericks · Dallas Mavericks",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Philadelphia 76ers vs Dallas Mavericks",
+      "kickoff": "2026-12-18T00:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Dallas Mavericks",
+      "odd": 3.38,
+      "estimated": false,
+      "profile": "AUDACIEUX",
+      "score": 29,
+      "fair_prob": 0.2754,
+      "ev": -0.0693,
+      "headline": "Dallas Mavericks : 5V-5D à l'extérieur, forme DDDVV contre VDDDD pour Philadelphia 76ers",
+      "legs": [
+        {
+          "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Philadelphia 76ers",
+          "away": "Dallas Mavericks",
+          "match": "Philadelphia 76ers vs Dallas Mavericks",
+          "kickoff": "2026-12-18T00:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Dallas Mavericks",
+          "point": null,
+          "selection": "Dallas Mavericks",
+          "odd": 3.38,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-17T10:30:05Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 1.69
     }
   }
 }

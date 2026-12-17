@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.555
 probabilite_reelle: 64.3
 ev_percent: -4.19
 mise_recommandee: 0.64
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.64
 type: pari
 id: 2d35573021ca035b35bd0414818bedd9_h2h_detroit-pistons
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: 2d35573021ca035b35bd0414818bedd9
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/safe]
+score_final: 108-120
+regle_le: 2026-12-17T11:30
 ---
 
 # 🛡️ SAFE — Detroit Pistons vs Phoenix Suns : Detroit Pistons
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/safe]
 
 ## Historique des cotes
 - 16/12 11:30 — Betclic **1.49** · fair 1.555 · EV -4.19 %
+
+> [!success] Réglé automatiquement le 17/12/2026 à 11:30
+> ❌ Perdu · score final 108-120 · profit **-0.64 €**
 
 ## Suivi
 

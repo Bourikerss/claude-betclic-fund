@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.679
 probabilite_reelle: 59.55
 ev_percent: -4.12
 mise_recommandee: 0.64
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.64
 type: pari
 id: f1c980f857dd11d640f972dc5a5f09e3_h2h_orlando-magic
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: f1c980f857dd11d640f972dc5a5f09e3
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/safe]
+score_final: 112-130
+regle_le: 2026-12-17T11:30
 ---
 
 # 🛡️ SAFE — Orlando Magic vs Cleveland Cavaliers : Orlando Magic
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/safe]
 
 ## Historique des cotes
 - 16/12 11:30 — Betclic **1.61** · fair 1.679 · EV -4.12 %
+
+> [!success] Réglé automatiquement le 17/12/2026 à 11:30
+> ❌ Perdu · score final 112-130 · profit **-0.64 €**
 
 ## Suivi
 
