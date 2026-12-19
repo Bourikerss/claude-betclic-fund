@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.233
 probabilite_reelle: 44.78
 ev_percent: -8.19
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: e70266663a38061d0040939fdb73dfbf_h2h_indiana-pacers
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: e70266663a38061d0040939fdb73dfbf
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 100-108
+regle_le: 2026-12-19T11:38
 ---
 
 # 🎯 SWEET SPOT — Indiana Pacers vs Portland Trail Blazers : Indiana Pacers
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 17/12 11:30 — Betclic **2.05** · fair 2.233 · EV -8.19 %
+
+> [!success] Réglé automatiquement le 19/12/2026 à 11:38
+> ❌ Perdu · score final 100-108 · profit **-0.50 €**
 
 ## Suivi
 

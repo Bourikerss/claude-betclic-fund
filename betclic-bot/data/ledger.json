@@ -961,6 +961,30 @@
       "bet_id": "bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks",
       "amount": -0.5,
       "balance": 4.03
+    },
+    {
+      "date": "2026-12-19T10:38:06Z",
+      "type": "GAIN",
+      "label": "Gain · Denver Nuggets vs Atlanta Hawks · Atlanta Hawks",
+      "bet_id": "1dd29cca19d34e7c3ce46c2f17be593f_h2h_atlanta-hawks",
+      "amount": 1.26,
+      "balance": 5.29
+    },
+    {
+      "date": "2026-12-19T10:38:06Z",
+      "type": "PERTE",
+      "label": "Perte · Indiana Pacers vs Portland Trail Blazers · Indiana Pacers",
+      "bet_id": "e70266663a38061d0040939fdb73dfbf_h2h_indiana-pacers",
+      "amount": 0.0,
+      "balance": 5.29
+    },
+    {
+      "date": "2026-12-19T10:38:06Z",
+      "type": "PERTE",
+      "label": "Perte · Philadelphia 76ers vs Dallas Mavericks · Dallas Mavericks",
+      "bet_id": "bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks",
+      "amount": 0.0,
+      "balance": 5.29
     }
   ],
   "bets": {
@@ -4253,18 +4277,19 @@
           "selection": "Atlanta Hawks",
           "odd": 2.53,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "115-122"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-17T10:30:05Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 1.26
+      "status": "GAGNE",
+      "payout": 1.26,
+      "profit": 0.76,
+      "settled_at": "2026-12-19T10:38:06Z",
+      "final_score": "115-122",
+      "potential_payout": 1.26,
+      "settled_odd": 2.53
     },
     "e70266663a38061d0040939fdb73dfbf_h2h_indiana-pacers": {
       "id": "e70266663a38061d0040939fdb73dfbf_h2h_indiana-pacers",
@@ -4301,18 +4326,19 @@
           "selection": "Indiana Pacers",
           "odd": 2.05,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "100-108"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-17T10:30:05Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 1.02
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-12-19T10:38:06Z",
+      "final_score": "100-108",
+      "potential_payout": 1.02,
+      "settled_odd": 2.05
     },
     "bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks": {
       "id": "bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks",
@@ -4349,18 +4375,19 @@
           "selection": "Dallas Mavericks",
           "odd": 3.38,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "111-108"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-17T10:30:05Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 1.69
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-12-19T10:38:06Z",
+      "final_score": "111-108",
+      "potential_payout": 1.69,
+      "settled_odd": 3.38
     }
   }
 }

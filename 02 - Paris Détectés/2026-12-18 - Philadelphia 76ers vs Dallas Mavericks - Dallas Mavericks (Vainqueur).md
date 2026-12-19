@@ -12,8 +12,8 @@ fair_odd_pinnacle: 3.632
 probabilite_reelle: 27.54
 ev_percent: -6.93
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: bbac99a30df5c40cf51a325fe9bc2847_h2h_dallas-mavericks
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: bbac99a30df5c40cf51a325fe9bc2847
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/audacieux]
+score_final: 111-108
+regle_le: 2026-12-19T11:38
 ---
 
 # 🔥 AUDACIEUX — Philadelphia 76ers vs Dallas Mavericks : Dallas Mavericks
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/audacieux]
 
 ## Historique des cotes
 - 17/12 11:30 — Betclic **3.38** · fair 3.632 · EV -6.93 %
+
+> [!success] Réglé automatiquement le 19/12/2026 à 11:38
+> ❌ Perdu · score final 111-108 · profit **-0.50 €**
 
 ## Suivi
 

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.624
 probabilite_reelle: 38.11
 ev_percent: -3.59
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.76
 type: pari
 id: 1dd29cca19d34e7c3ce46c2f17be593f_h2h_atlanta-hawks
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: 1dd29cca19d34e7c3ce46c2f17be593f
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/audacieux]
+score_final: 115-122
+regle_le: 2026-12-19T11:38
 ---
 
 # 🔥 AUDACIEUX — Denver Nuggets vs Atlanta Hawks : Atlanta Hawks
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/audacieux]
 
 ## Historique des cotes
 - 17/12 11:30 — Betclic **2.53** · fair 2.624 · EV -3.59 %
+
+> [!success] Réglé automatiquement le 19/12/2026 à 11:38
+> ✅ Gagné · score final 115-122 · profit **+0.76 €**
 
 ## Suivi
 
