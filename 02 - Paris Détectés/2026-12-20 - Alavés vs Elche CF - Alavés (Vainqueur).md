@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.899
 probabilite_reelle: 52.65
 ev_percent: -5.23
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.4
 type: pari
 id: b6df888a4e89e3e431437e7d5bc8c56b_h2h_alaves
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: soccer_spain_la_liga
 event_id: b6df888a4e89e3e431437e7d5bc8c56b
 liens: ['[[Football]]', '[[La Liga]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: 2-0
+regle_le: 2026-12-21T11:43
 ---
 
 # 🎯 SWEET SPOT — Alavés vs Elche CF : Alavés
@@ -110,6 +112,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 20/12 11:33 — Betclic **1.8** · fair 1.899 · EV -5.23 %
+
+> [!success] Réglé automatiquement le 21/12/2026 à 11:43
+> ✅ Gagné · score final 2-0 · profit **+0.40 €**
 
 ## Suivi
 

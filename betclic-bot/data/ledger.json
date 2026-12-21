@@ -1009,6 +1009,54 @@
       "bet_id": "combo_20261220",
       "amount": -0.5,
       "balance": 3.79
+    },
+    {
+      "date": "2026-12-21T10:43:32Z",
+      "type": "GAIN",
+      "label": "Gain · Alavés vs Elche CF · Alavés",
+      "bet_id": "b6df888a4e89e3e431437e7d5bc8c56b_h2h_alaves",
+      "amount": 0.9,
+      "balance": 4.69
+    },
+    {
+      "date": "2026-12-21T10:43:32Z",
+      "type": "GAIN",
+      "label": "Gain · Fiorentina vs Bologna · Bologna (remboursé si nul)",
+      "bet_id": "14c4687a6704cdfd2e1fbec6e1830d9d_dnb_bologna",
+      "amount": 1.23,
+      "balance": 5.92
+    },
+    {
+      "date": "2026-12-21T10:43:32Z",
+      "type": "PERTE",
+      "label": "Perte · Combiné du jour · 2 sélections",
+      "bet_id": "combo_20261220",
+      "amount": 0.0,
+      "balance": 5.92
+    },
+    {
+      "date": "2026-12-21T10:43:32Z",
+      "type": "MISE",
+      "label": "Mise · Athletic Bilbao vs Real Betis · Nul ou Real Betis",
+      "bet_id": "757d17128db67ba3b3eb351149229ff8_double_chance_x2",
+      "amount": -0.5,
+      "balance": 5.42
+    },
+    {
+      "date": "2026-12-21T10:43:32Z",
+      "type": "MISE",
+      "label": "Mise · Cleveland Cavaliers vs New York Knicks · New York Knicks",
+      "bet_id": "f8ea204f50d5bb3fef7bea4eed6acd37_h2h_new-york-knicks",
+      "amount": -0.5,
+      "balance": 4.92
+    },
+    {
+      "date": "2026-12-21T10:43:32Z",
+      "type": "MISE",
+      "label": "Mise · Combiné du jour · 2 sélections",
+      "bet_id": "combo_20261221",
+      "amount": -0.5,
+      "balance": 4.42
     }
   ],
   "bets": {
@@ -4448,18 +4496,19 @@
           "selection": "Alavés",
           "odd": 1.8,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "2-0"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-20T10:33:12Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.9
+      "status": "GAGNE",
+      "payout": 0.9,
+      "profit": 0.4,
+      "settled_at": "2026-12-21T10:43:32Z",
+      "final_score": "2-0",
+      "potential_payout": 0.9,
+      "settled_odd": 1.8
     },
     "14c4687a6704cdfd2e1fbec6e1830d9d_dnb_bologna": {
       "id": "14c4687a6704cdfd2e1fbec6e1830d9d_dnb_bologna",
@@ -4496,18 +4545,19 @@
           "selection": "Bologna (remboursé si nul)",
           "odd": 2.45,
           "estimated": true,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "1-3"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-20T10:33:12Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 1.23
+      "status": "GAGNE",
+      "payout": 1.23,
+      "profit": 0.73,
+      "settled_at": "2026-12-21T10:43:32Z",
+      "final_score": "1-3",
+      "potential_payout": 1.23,
+      "settled_odd": 2.45
     },
     "combo_20261220": {
       "id": "combo_20261220",
@@ -4545,8 +4595,8 @@
           "odd": 1.25,
           "estimated": true,
           "headline": "Levante marque 1,3 buts/match, Getafe en encaisse 1,8",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "1-0"
         },
         {
           "event_id": "62a071dd8ec7c330800083b0cec9f74c",
@@ -4565,18 +4615,184 @@
           "odd": 1.39,
           "estimated": true,
           "headline": "Manchester United marque 1,3 buts/match, Arsenal en encaisse 1,3",
+          "status": "GAGNE",
+          "final_score": "3-2"
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-20T10:33:12Z",
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-12-21T10:43:32Z",
+      "final_score": "1-0 · 3-2",
+      "potential_payout": 0.87,
+      "settled_odd": 1.74
+    },
+    "757d17128db67ba3b3eb351149229ff8_double_chance_x2": {
+      "id": "757d17128db67ba3b3eb351149229ff8_double_chance_x2",
+      "kind": "SIMPLE",
+      "label": "Athletic Bilbao vs Real Betis · Nul ou Real Betis",
+      "sport": "Football",
+      "competition": "La Liga",
+      "match": "Athletic Bilbao vs Real Betis",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "market": "double_chance",
+      "market_label": "Double chance",
+      "selection": "Nul ou Real Betis",
+      "odd": 1.81,
+      "estimated": true,
+      "profile": "SWEET_SPOT",
+      "score": 52,
+      "fair_prob": 0.4978,
+      "ev": -0.0557,
+      "headline": "Real Betis : 6V-3N-2D à l'extérieur, forme VDVNN contre DVNVN pour Athletic Bilbao",
+      "legs": [
+        {
+          "event_id": "757d17128db67ba3b3eb351149229ff8",
+          "sport_key": "soccer_spain_la_liga",
+          "sport": "Football",
+          "competition": "La Liga",
+          "home": "Athletic Bilbao",
+          "away": "Real Betis",
+          "match": "Athletic Bilbao vs Real Betis",
+          "kickoff": "2026-12-21T20:00:00Z",
+          "market": "double_chance",
+          "market_label": "Double chance",
+          "outcome_name": "X2",
+          "point": null,
+          "selection": "Nul ou Real Betis",
+          "odd": 1.81,
+          "estimated": true,
           "status": "EN_ATTENTE",
           "final_score": null
         }
       ],
       "stake": 0.5,
-      "placed_at": "2026-12-20T10:33:12Z",
+      "placed_at": "2026-12-21T10:43:32Z",
       "status": "EN_ATTENTE",
       "payout": null,
       "profit": null,
       "settled_at": null,
       "final_score": null,
-      "potential_payout": 0.87
+      "potential_payout": 0.91
+    },
+    "f8ea204f50d5bb3fef7bea4eed6acd37_h2h_new-york-knicks": {
+      "id": "f8ea204f50d5bb3fef7bea4eed6acd37_h2h_new-york-knicks",
+      "kind": "SIMPLE",
+      "label": "Cleveland Cavaliers vs New York Knicks · New York Knicks",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Cleveland Cavaliers vs New York Knicks",
+      "kickoff": "2026-12-22T00:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "New York Knicks",
+      "odd": 2.12,
+      "estimated": false,
+      "profile": "SWEET_SPOT",
+      "score": 46,
+      "fair_prob": 0.4541,
+      "ev": -0.0373,
+      "headline": "New York Knicks : 8V-7D à l'extérieur, forme VDVVD contre DDVDV pour Cleveland Cavaliers",
+      "legs": [
+        {
+          "event_id": "f8ea204f50d5bb3fef7bea4eed6acd37",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Cleveland Cavaliers",
+          "away": "New York Knicks",
+          "match": "Cleveland Cavaliers vs New York Knicks",
+          "kickoff": "2026-12-22T00:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "New York Knicks",
+          "point": null,
+          "selection": "New York Knicks",
+          "odd": 2.12,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-21T10:43:32Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 1.06
+    },
+    "combo_20261221": {
+      "id": "combo_20261221",
+      "kind": "COMBINE",
+      "label": "Combiné du jour · 2 sélections",
+      "sport": "Multi",
+      "competition": "NBA",
+      "match": "Miami Heat vs Chicago Bulls + Brooklyn Nets vs Portland Trail Blazers",
+      "kickoff": "2026-12-22T00:40:00Z",
+      "market": "combo",
+      "market_label": "Combiné",
+      "selection": "Miami Heat + Portland Trail Blazers",
+      "odd": 1.76,
+      "estimated": false,
+      "profile": "COMBINE",
+      "score": 74,
+      "fair_prob": 0.4847,
+      "ev": -0.147,
+      "headline": "2 sélections, 48 % de réussite combinée selon Pinnacle",
+      "legs": [
+        {
+          "event_id": "1e66036661055475504803371bc82ec3",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Miami Heat",
+          "away": "Chicago Bulls",
+          "match": "Miami Heat vs Chicago Bulls",
+          "kickoff": "2026-12-22T00:40:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Miami Heat",
+          "point": null,
+          "selection": "Miami Heat",
+          "odd": 1.3,
+          "estimated": false,
+          "headline": "Miami Heat : 12V-3D à domicile, forme VVDVV contre VDVVD pour Chicago Bulls",
+          "status": "EN_ATTENTE",
+          "final_score": null
+        },
+        {
+          "event_id": "5cfb7d965de425be6f221c01d4fd4d36",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Brooklyn Nets",
+          "away": "Portland Trail Blazers",
+          "match": "Brooklyn Nets vs Portland Trail Blazers",
+          "kickoff": "2026-12-22T00:40:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Portland Trail Blazers",
+          "point": null,
+          "selection": "Portland Trail Blazers",
+          "odd": 1.35,
+          "estimated": false,
+          "headline": "Portland Trail Blazers : 10V-5D à l'extérieur, forme DDDVV contre DVDDV pour Brooklyn Nets",
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-21T10:43:32Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 0.88
     }
   }
 }

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.713
 probabilite_reelle: 36.86
 ev_percent: -5.7
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.73
 type: pari
 id: 14c4687a6704cdfd2e1fbec6e1830d9d_dnb_bologna
 type_marche: dnb
@@ -37,6 +37,8 @@ sport_key: soccer_italy_serie_a
 event_id: 14c4687a6704cdfd2e1fbec6e1830d9d
 liens: ['[[Football]]', '[[Serie A]]']
 tags: [pari, football, profil/audacieux]
+score_final: 1-3
+regle_le: 2026-12-21T11:43
 ---
 
 # 🔥 AUDACIEUX — Fiorentina vs Bologna : Bologna (remboursé si nul)
@@ -112,6 +114,9 @@ tags: [pari, football, profil/audacieux]
 
 ## Historique des cotes
 - 20/12 11:33 — Betclic ≈ 2.56 (estimée, minimum 2.45) · fair 2.713 · EV -5.70 %
+
+> [!success] Réglé automatiquement le 21/12/2026 à 11:43
+> ✅ Gagné · score final 1-3 · profit **+0.73 €**
 
 ## Suivi
 
