@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.202
 probabilite_reelle: 45.41
 ev_percent: -3.73
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: f8ea204f50d5bb3fef7bea4eed6acd37_h2h_new-york-knicks
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: f8ea204f50d5bb3fef7bea4eed6acd37
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 107-100
+regle_le: 2026-12-22T11:34
 ---
 
 # 🎯 SWEET SPOT — Cleveland Cavaliers vs New York Knicks : New York Knicks
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 21/12 11:43 — Betclic **2.12** · fair 2.202 · EV -3.73 %
+
+> [!success] Réglé automatiquement le 22/12/2026 à 11:34
+> ❌ Perdu · score final 107-100 · profit **-0.50 €**
 
 ## Suivi
 

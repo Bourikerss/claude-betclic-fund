@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.009
 probabilite_reelle: 49.78
 ev_percent: -5.57
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: 757d17128db67ba3b3eb351149229ff8_double_chance_x2
 type_marche: double_chance
@@ -37,6 +37,8 @@ sport_key: soccer_spain_la_liga
 event_id: 757d17128db67ba3b3eb351149229ff8
 liens: ['[[Football]]', '[[La Liga]]']
 tags: [pari, football, profil/sweet_spot]
+score_final: 2-1
+regle_le: 2026-12-22T11:34
 ---
 
 # 🎯 SWEET SPOT — Athletic Bilbao vs Real Betis : Nul ou Real Betis
@@ -111,6 +113,9 @@ tags: [pari, football, profil/sweet_spot]
 
 ## Historique des cotes
 - 21/12 11:43 — Betclic ≈ 1.90 (estimée, minimum 1.81) · fair 2.009 · EV -5.57 %
+
+> [!success] Réglé automatiquement le 22/12/2026 à 11:34
+> ❌ Perdu · score final 2-1 · profit **-0.50 €**
 
 ## Suivi
 
