@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.375
 probabilite_reelle: 42.11
 ev_percent: -3.16
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.65
 type: pari
 id: 579feb8412bfc62b1689f8f81b86796d_h2h_dallas-mavericks
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: 579feb8412bfc62b1689f8f81b86796d
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 118-128
+regle_le: 2026-12-23T11:40
 ---
 
 # 🎯 SWEET SPOT — Golden State Warriors vs Dallas Mavericks : Dallas Mavericks
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 22/12 11:34 — Betclic **2.3** · fair 2.375 · EV -3.16 %
+
+> [!success] Réglé automatiquement le 23/12/2026 à 11:40
+> ✅ Gagné · score final 118-128 · profit **+0.65 €**
 
 ## Suivi
 

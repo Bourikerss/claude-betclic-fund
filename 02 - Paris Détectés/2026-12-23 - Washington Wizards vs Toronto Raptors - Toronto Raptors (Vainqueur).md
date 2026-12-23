@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.053
 probabilite_reelle: 48.71
 ev_percent: -5.01
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: d21907eacb8c50d2d52ce084bc76c9e6_h2h_toronto-raptors
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: d21907eacb8c50d2d52ce084bc76c9e6
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 109-102
+regle_le: 2026-12-23T11:40
 ---
 
 # 🎯 SWEET SPOT — Washington Wizards vs Toronto Raptors : Toronto Raptors
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 22/12 11:34 — Betclic **1.95** · fair 2.053 · EV -5.01 %
+
+> [!success] Réglé automatiquement le 23/12/2026 à 11:40
+> ❌ Perdu · score final 109-102 · profit **-0.50 €**
 
 ## Suivi
 
