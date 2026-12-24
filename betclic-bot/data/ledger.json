@@ -1129,6 +1129,22 @@
       "bet_id": "combo_20261223",
       "amount": -0.5,
       "balance": 3.57
+    },
+    {
+      "date": "2026-12-24T10:45:27Z",
+      "type": "PERTE",
+      "label": "Perte · Los Angeles Lakers vs Denver Nuggets · Los Angeles Lakers",
+      "bet_id": "1331ce0cfba4f97459eee111124cdf66_h2h_los-angeles-lakers",
+      "amount": 0.0,
+      "balance": 3.57
+    },
+    {
+      "date": "2026-12-24T10:45:27Z",
+      "type": "PERTE",
+      "label": "Perte · Combiné du jour · 3 sélections",
+      "bet_id": "combo_20261223",
+      "amount": 0.0,
+      "balance": 3.57
     }
   ],
   "bets": {
@@ -5002,18 +5018,19 @@
           "selection": "Los Angeles Lakers",
           "odd": 1.51,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "110-132"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-23T10:40:53Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.76
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-12-24T10:45:27Z",
+      "final_score": "110-132",
+      "potential_payout": 0.76,
+      "settled_odd": 1.51
     },
     "combo_20261223": {
       "id": "combo_20261223",
@@ -5051,8 +5068,8 @@
           "odd": 1.2,
           "estimated": false,
           "headline": "Minnesota Timberwolves : 10V-3D à l'extérieur, forme VVDDD contre DDDDD pour Milwaukee Bucks",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "96-104"
         },
         {
           "event_id": "b1e9a52f3e419403923222a22a6927ad",
@@ -5071,8 +5088,8 @@
           "odd": 1.17,
           "estimated": false,
           "headline": "San Antonio Spurs : 11V-3D à l'extérieur, forme VVDVV contre VDDVV pour Brooklyn Nets",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "90-94"
         },
         {
           "event_id": "affeb76a197c29ca2f630ff87615cc1b",
@@ -5091,18 +5108,19 @@
           "odd": 1.28,
           "estimated": false,
           "headline": "Miami Heat : 13V-3D à domicile, forme VDVVV contre DVVDD pour Chicago Bulls",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "PERDU",
+          "final_score": "110-143"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-23T10:40:53Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.9
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-12-24T10:45:27Z",
+      "final_score": "96-104 · 90-94 · 110-143",
+      "potential_payout": 0.9,
+      "settled_odd": 1.8
     }
   }
 }

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.129
 probabilite_reelle: 46.96
 ev_percent: -15.47
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: combo_20261223
 type_marche: combo
@@ -22,6 +22,8 @@ bankroll_reference: 4.57
 detecte_le: 2026-12-23T11:40
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, combine, profil/combine]
+score_final: 96-104 · 90-94 · 110-143
+regle_le: 2026-12-24T11:45
 ---
 
 # 🧩 Combiné du jour — 23/12/2026
@@ -43,7 +45,8 @@ EV -15.5 % : les marges de chaque sélection se multiplient dans un combiné.
 
 ## Résultat
 
-En attente : réglé automatiquement par `auto_settle` (scores ESPN).
+> [!success] Réglé automatiquement le 24/12/2026 à 11:45
+> ❌ Perdu · score final 96-104 · 90-94 · 110-143 · profit **-0.50 €**
 
 ## Notes personnelles
 

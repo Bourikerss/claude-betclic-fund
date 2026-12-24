@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.612
 probabilite_reelle: 62.04
 ev_percent: -6.31
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: 1331ce0cfba4f97459eee111124cdf66_h2h_los-angeles-lakers
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: 1331ce0cfba4f97459eee111124cdf66
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/safe]
+score_final: 110-132
+regle_le: 2026-12-24T11:45
 ---
 
 # 🛡️ SAFE — Los Angeles Lakers vs Denver Nuggets : Los Angeles Lakers
@@ -110,6 +112,9 @@ tags: [pari, basketball, profil/safe]
 
 ## Historique des cotes
 - 23/12 11:40 — Betclic **1.51** · fair 1.612 · EV -6.31 %
+
+> [!success] Réglé automatiquement le 24/12/2026 à 11:45
+> ❌ Perdu · score final 110-132 · profit **-0.50 €**
 
 ## Suivi
 
