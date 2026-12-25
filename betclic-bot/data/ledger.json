@@ -1145,6 +1145,22 @@
       "bet_id": "combo_20261223",
       "amount": 0.0,
       "balance": 3.57
+    },
+    {
+      "date": "2026-12-25T10:41:22Z",
+      "type": "MISE",
+      "label": "Mise · New York Knicks vs San Antonio Spurs · San Antonio Spurs",
+      "bet_id": "a6555e8b7252dfb32f1817fc8c59ad83_h2h_san-antonio-spurs",
+      "amount": -0.5,
+      "balance": 3.07
+    },
+    {
+      "date": "2026-12-25T10:41:22Z",
+      "type": "MISE",
+      "label": "Mise · Los Angeles Lakers vs Philadelphia 76ers · Los Angeles Lakers",
+      "bet_id": "dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers",
+      "amount": -0.5,
+      "balance": 2.57
     }
   ],
   "bets": {
@@ -5121,6 +5137,102 @@
       "final_score": "96-104 · 90-94 · 110-143",
       "potential_payout": 0.9,
       "settled_odd": 1.8
+    },
+    "a6555e8b7252dfb32f1817fc8c59ad83_h2h_san-antonio-spurs": {
+      "id": "a6555e8b7252dfb32f1817fc8c59ad83_h2h_san-antonio-spurs",
+      "kind": "SIMPLE",
+      "label": "New York Knicks vs San Antonio Spurs · San Antonio Spurs",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "New York Knicks vs San Antonio Spurs",
+      "kickoff": "2026-12-25T17:00:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "San Antonio Spurs",
+      "odd": 1.49,
+      "estimated": false,
+      "profile": "SAFE",
+      "score": 57,
+      "fair_prob": 0.6502,
+      "ev": -0.0312,
+      "headline": "San Antonio Spurs : 14V-3D à l'extérieur, forme VDVVV contre VVDDD pour New York Knicks",
+      "legs": [
+        {
+          "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "New York Knicks",
+          "away": "San Antonio Spurs",
+          "match": "New York Knicks vs San Antonio Spurs",
+          "kickoff": "2026-12-25T17:00:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "San Antonio Spurs",
+          "point": null,
+          "selection": "San Antonio Spurs",
+          "odd": 1.49,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-25T10:41:22Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 0.74
+    },
+    "dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers": {
+      "id": "dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers",
+      "kind": "SIMPLE",
+      "label": "Los Angeles Lakers vs Philadelphia 76ers · Los Angeles Lakers",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Los Angeles Lakers vs Philadelphia 76ers",
+      "kickoff": "2026-12-25T22:00:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Los Angeles Lakers",
+      "odd": 1.93,
+      "estimated": false,
+      "profile": "SWEET_SPOT",
+      "score": 52,
+      "fair_prob": 0.4884,
+      "ev": -0.0573,
+      "headline": "Los Angeles Lakers : 10V-4D à domicile, forme VVVVD contre DDVDD pour Philadelphia 76ers",
+      "legs": [
+        {
+          "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Los Angeles Lakers",
+          "away": "Philadelphia 76ers",
+          "match": "Los Angeles Lakers vs Philadelphia 76ers",
+          "kickoff": "2026-12-25T22:00:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Los Angeles Lakers",
+          "point": null,
+          "selection": "Los Angeles Lakers",
+          "odd": 1.93,
+          "estimated": false,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-25T10:41:22Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 0.96
     }
   }
 }
