@@ -1161,6 +1161,30 @@
       "bet_id": "dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers",
       "amount": -0.5,
       "balance": 2.57
+    },
+    {
+      "date": "2026-12-28T10:30:25Z",
+      "type": "GAIN",
+      "label": "Gain · New York Knicks vs San Antonio Spurs · San Antonio Spurs",
+      "bet_id": "a6555e8b7252dfb32f1817fc8c59ad83_h2h_san-antonio-spurs",
+      "amount": 0.74,
+      "balance": 3.31
+    },
+    {
+      "date": "2026-12-28T10:30:25Z",
+      "type": "PERTE",
+      "label": "Perte · Los Angeles Lakers vs Philadelphia 76ers · Los Angeles Lakers",
+      "bet_id": "dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers",
+      "amount": 0.0,
+      "balance": 3.31
+    },
+    {
+      "date": "2026-12-28T10:30:25Z",
+      "type": "MISE",
+      "label": "Mise · Toronto Raptors vs New Orleans Pelicans · Toronto Raptors",
+      "bet_id": "ceaad85f17bd8cb38c3d891b53f18dc7_h2h_toronto-raptors",
+      "amount": -0.5,
+      "balance": 2.81
     }
   ],
   "bets": {
@@ -5173,18 +5197,19 @@
           "selection": "San Antonio Spurs",
           "odd": 1.49,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "91-93"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-25T10:41:22Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 0.74
+      "status": "GAGNE",
+      "payout": 0.74,
+      "profit": 0.24,
+      "settled_at": "2026-12-28T10:30:25Z",
+      "final_score": "91-93",
+      "potential_payout": 0.74,
+      "settled_odd": 1.49
     },
     "dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers": {
       "id": "dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers",
@@ -5221,18 +5246,67 @@
           "selection": "Los Angeles Lakers",
           "odd": 1.93,
           "estimated": false,
+          "status": "PERDU",
+          "final_score": "104-126"
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-25T10:41:22Z",
+      "status": "PERDU",
+      "payout": 0.0,
+      "profit": -0.5,
+      "settled_at": "2026-12-28T10:30:25Z",
+      "final_score": "104-126",
+      "potential_payout": 0.96,
+      "settled_odd": 1.93
+    },
+    "ceaad85f17bd8cb38c3d891b53f18dc7_h2h_toronto-raptors": {
+      "id": "ceaad85f17bd8cb38c3d891b53f18dc7_h2h_toronto-raptors",
+      "kind": "SIMPLE",
+      "label": "Toronto Raptors vs New Orleans Pelicans · Toronto Raptors",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Toronto Raptors vs New Orleans Pelicans",
+      "kickoff": "2026-12-29T00:40:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Toronto Raptors",
+      "odd": 1.51,
+      "estimated": false,
+      "profile": "SAFE",
+      "score": 43,
+      "fair_prob": 0.6247,
+      "ev": -0.0567,
+      "headline": "Toronto Raptors : 7V-8D à domicile, forme VVDDD contre DDDDD pour New Orleans Pelicans",
+      "legs": [
+        {
+          "event_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Toronto Raptors",
+          "away": "New Orleans Pelicans",
+          "match": "Toronto Raptors vs New Orleans Pelicans",
+          "kickoff": "2026-12-29T00:40:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Toronto Raptors",
+          "point": null,
+          "selection": "Toronto Raptors",
+          "odd": 1.51,
+          "estimated": false,
           "status": "EN_ATTENTE",
           "final_score": null
         }
       ],
       "stake": 0.5,
-      "placed_at": "2026-12-25T10:41:22Z",
+      "placed_at": "2026-12-28T10:30:25Z",
       "status": "EN_ATTENTE",
       "payout": null,
       "profit": null,
       "settled_at": null,
       "final_score": null,
-      "potential_payout": 0.96
+      "potential_payout": 0.76
     }
   }
 }

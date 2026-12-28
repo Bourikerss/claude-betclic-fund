@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.538
 probabilite_reelle: 65.02
 ev_percent: -3.12
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.24
 type: pari
 id: a6555e8b7252dfb32f1817fc8c59ad83_h2h_san-antonio-spurs
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: a6555e8b7252dfb32f1817fc8c59ad83
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/safe]
+score_final: 91-93
+regle_le: 2026-12-28T11:30
 ---
 
 # 🛡️ SAFE — New York Knicks vs San Antonio Spurs : San Antonio Spurs
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/safe]
 
 ## Historique des cotes
 - 25/12 11:41 — Betclic **1.49** · fair 1.538 · EV -3.12 %
+
+> [!success] Réglé automatiquement le 28/12/2026 à 11:30
+> ✅ Gagné · score final 91-93 · profit **+0.24 €**
 
 ## Suivi
 

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.047
 probabilite_reelle: 48.84
 ev_percent: -5.73
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: PERDU
+profit: -0.5
 type: pari
 id: dfd908bad3a3bfcae9e08bf128273b18_h2h_los-angeles-lakers
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: dfd908bad3a3bfcae9e08bf128273b18
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 104-126
+regle_le: 2026-12-28T11:30
 ---
 
 # 🎯 SWEET SPOT — Los Angeles Lakers vs Philadelphia 76ers : Los Angeles Lakers
@@ -110,6 +112,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 25/12 11:41 — Betclic **1.93** · fair 2.047 · EV -5.73 %
+
+> [!success] Réglé automatiquement le 28/12/2026 à 11:30
+> ❌ Perdu · score final 104-126 · profit **-0.50 €**
 
 ## Suivi
 
