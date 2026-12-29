@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.601
 probabilite_reelle: 62.47
 ev_percent: -5.67
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.26
 type: pari
 id: ceaad85f17bd8cb38c3d891b53f18dc7_h2h_toronto-raptors
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: ceaad85f17bd8cb38c3d891b53f18dc7
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/safe]
+score_final: 108-95
+regle_le: 2026-12-29T11:36
 ---
 
 # 🛡️ SAFE — Toronto Raptors vs New Orleans Pelicans : Toronto Raptors
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/safe]
 
 ## Historique des cotes
 - 28/12 11:30 — Betclic **1.51** · fair 1.601 · EV -5.67 %
+
+> [!success] Réglé automatiquement le 29/12/2026 à 11:36
+> ✅ Gagné · score final 108-95 · profit **+0.26 €**
 
 ## Suivi
 

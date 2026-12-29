@@ -1185,6 +1185,30 @@
       "bet_id": "ceaad85f17bd8cb38c3d891b53f18dc7_h2h_toronto-raptors",
       "amount": -0.5,
       "balance": 2.81
+    },
+    {
+      "date": "2026-12-29T10:36:40Z",
+      "type": "GAIN",
+      "label": "Gain · Toronto Raptors vs New Orleans Pelicans · Toronto Raptors",
+      "bet_id": "ceaad85f17bd8cb38c3d891b53f18dc7_h2h_toronto-raptors",
+      "amount": 0.76,
+      "balance": 3.57
+    },
+    {
+      "date": "2026-12-29T10:36:40Z",
+      "type": "MISE",
+      "label": "Mise · Dallas Mavericks vs Miami Heat · Dallas Mavericks",
+      "bet_id": "b219621a6cfcc507d0aaf8290c2600e0_h2h_dallas-mavericks",
+      "amount": -0.5,
+      "balance": 3.07
+    },
+    {
+      "date": "2026-12-29T10:36:40Z",
+      "type": "MISE",
+      "label": "Mise · Tottenham Hotspur vs Brighton and Hove Albion · Tottenham Hotspur : moins de 1.5 buts",
+      "bet_id": "7b8e9fbe2e01f6d226912da50200056b_team_totals_tottenham-hotspur-under_+1.5",
+      "amount": -0.5,
+      "balance": 2.57
     }
   ],
   "bets": {
@@ -5295,18 +5319,115 @@
           "selection": "Toronto Raptors",
           "odd": 1.51,
           "estimated": false,
+          "status": "GAGNE",
+          "final_score": "108-95"
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-28T10:30:25Z",
+      "status": "GAGNE",
+      "payout": 0.76,
+      "profit": 0.26,
+      "settled_at": "2026-12-29T10:36:40Z",
+      "final_score": "108-95",
+      "potential_payout": 0.76,
+      "settled_odd": 1.51
+    },
+    "b219621a6cfcc507d0aaf8290c2600e0_h2h_dallas-mavericks": {
+      "id": "b219621a6cfcc507d0aaf8290c2600e0_h2h_dallas-mavericks",
+      "kind": "SIMPLE",
+      "label": "Dallas Mavericks vs Miami Heat · Dallas Mavericks",
+      "sport": "Basketball",
+      "competition": "NBA",
+      "match": "Dallas Mavericks vs Miami Heat",
+      "kickoff": "2026-12-30T01:10:00Z",
+      "market": "h2h",
+      "market_label": "Vainqueur du match",
+      "selection": "Dallas Mavericks",
+      "odd": 2.0,
+      "estimated": false,
+      "profile": "SWEET_SPOT",
+      "score": 63,
+      "fair_prob": 0.4974,
+      "ev": -0.0052,
+      "headline": "Dallas Mavericks : 11V-5D à domicile, forme DVVVV contre VVDDD pour Miami Heat",
+      "legs": [
+        {
+          "event_id": "b219621a6cfcc507d0aaf8290c2600e0",
+          "sport_key": "basketball_nba",
+          "sport": "Basketball",
+          "competition": "NBA",
+          "home": "Dallas Mavericks",
+          "away": "Miami Heat",
+          "match": "Dallas Mavericks vs Miami Heat",
+          "kickoff": "2026-12-30T01:10:00Z",
+          "market": "h2h",
+          "market_label": "Vainqueur du match",
+          "outcome_name": "Dallas Mavericks",
+          "point": null,
+          "selection": "Dallas Mavericks",
+          "odd": 2.0,
+          "estimated": false,
           "status": "EN_ATTENTE",
           "final_score": null
         }
       ],
       "stake": 0.5,
-      "placed_at": "2026-12-28T10:30:25Z",
+      "placed_at": "2026-12-29T10:36:40Z",
       "status": "EN_ATTENTE",
       "payout": null,
       "profit": null,
       "settled_at": null,
       "final_score": null,
-      "potential_payout": 0.76
+      "potential_payout": 1.0
+    },
+    "7b8e9fbe2e01f6d226912da50200056b_team_totals_tottenham-hotspur-under_+1.5": {
+      "id": "7b8e9fbe2e01f6d226912da50200056b_team_totals_tottenham-hotspur-under_+1.5",
+      "kind": "SIMPLE",
+      "label": "Tottenham Hotspur vs Brighton and Hove Albion · Tottenham Hotspur : moins de 1.5 buts",
+      "sport": "Football",
+      "competition": "Premier League",
+      "match": "Tottenham Hotspur vs Brighton and Hove Albion",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "market": "team_totals",
+      "market_label": "Buts d'une équipe",
+      "selection": "Tottenham Hotspur : moins de 1.5 buts",
+      "odd": 1.4,
+      "estimated": true,
+      "profile": "SAFE",
+      "score": 56,
+      "fair_prob": 0.6446,
+      "ev": -0.0558,
+      "headline": "Tottenham Hotspur marque 1,0 buts/match, Brighton and Hove Albion en encaisse 0,5",
+      "legs": [
+        {
+          "event_id": "7b8e9fbe2e01f6d226912da50200056b",
+          "sport_key": "soccer_epl",
+          "sport": "Football",
+          "competition": "Premier League",
+          "home": "Tottenham Hotspur",
+          "away": "Brighton and Hove Albion",
+          "match": "Tottenham Hotspur vs Brighton and Hove Albion",
+          "kickoff": "2026-12-29T19:30:00Z",
+          "market": "team_totals",
+          "market_label": "Buts d'une équipe",
+          "outcome_name": "Tottenham Hotspur Under",
+          "point": 1.5,
+          "selection": "Tottenham Hotspur : moins de 1.5 buts",
+          "odd": 1.4,
+          "estimated": true,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.5,
+      "placed_at": "2026-12-29T10:36:40Z",
+      "status": "EN_ATTENTE",
+      "payout": null,
+      "profit": null,
+      "settled_at": null,
+      "final_score": null,
+      "potential_payout": 0.7
     }
   }
 }
