@@ -12,8 +12,8 @@ fair_odd_pinnacle: 1.551
 probabilite_reelle: 64.46
 ev_percent: -5.58
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.2
 type: pari
 id: 7b8e9fbe2e01f6d226912da50200056b_team_totals_tottenham-hotspur-under_+1.5
 type_marche: team_totals
@@ -37,6 +37,8 @@ sport_key: soccer_epl
 event_id: 7b8e9fbe2e01f6d226912da50200056b
 liens: ['[[Football]]', '[[Premier League]]']
 tags: [pari, football, profil/safe]
+score_final: 1-1
+regle_le: 2026-12-31T11:39
 ---
 
 # 🛡️ SAFE — Tottenham Hotspur vs Brighton and Hove Albion : Tottenham Hotspur : moins de 1.5 buts
@@ -112,6 +114,9 @@ tags: [pari, football, profil/safe]
 
 ## Historique des cotes
 - 29/12 11:36 — Betclic ≈ 1.46 (estimée, minimum 1.4) · fair 1.551 · EV -5.58 %
+
+> [!success] Réglé automatiquement le 31/12/2026 à 11:39
+> ✅ Gagné · score final 1-1 · profit **+0.20 €**
 
 ## Suivi
 

@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.01
 probabilite_reelle: 49.74
 ev_percent: -0.52
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.5
 type: pari
 id: b219621a6cfcc507d0aaf8290c2600e0_h2h_dallas-mavericks
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: b219621a6cfcc507d0aaf8290c2600e0
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 115-99
+regle_le: 2026-12-31T11:39
 ---
 
 # 🎯 SWEET SPOT — Dallas Mavericks vs Miami Heat : Dallas Mavericks
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 29/12 11:36 — Betclic **2.0** · fair 2.010 · EV -0.52 %
+
+> [!success] Réglé automatiquement le 31/12/2026 à 11:39
+> ✅ Gagné · score final 115-99 · profit **+0.50 €**
 
 ## Suivi
 
