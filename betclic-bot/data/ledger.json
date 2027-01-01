@@ -1241,6 +1241,30 @@
       "bet_id": "combo_20261231",
       "amount": -0.5,
       "balance": 3.27
+    },
+    {
+      "date": "2027-01-01T10:30:30Z",
+      "type": "GAIN",
+      "label": "Gain · Indiana Pacers vs Orlando Magic · Orlando Magic",
+      "bet_id": "d1a909f847c9085dbe2bc5f154f47fe5_h2h_orlando-magic",
+      "amount": 1.11,
+      "balance": 4.38
+    },
+    {
+      "date": "2027-01-01T10:30:30Z",
+      "type": "GAIN",
+      "label": "Gain · Combiné du jour · 3 sélections",
+      "bet_id": "combo_20261231",
+      "amount": 0.87,
+      "balance": 5.25
+    },
+    {
+      "date": "2027-01-01T10:30:30Z",
+      "type": "MISE",
+      "label": "Mise · Leeds United vs Everton · Everton : plus de 0.5 but",
+      "bet_id": "13207f9928ae7f8b9c7649a7cd22d9db_team_totals_everton-over_+0.5",
+      "amount": -0.53,
+      "balance": 4.72
     }
   ],
   "bets": {
@@ -5498,18 +5522,19 @@
           "selection": "Orlando Magic",
           "odd": 2.22,
           "estimated": false,
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "110-135"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-31T10:39:16Z",
-      "status": "EN_ATTENTE",
-      "payout": null,
-      "profit": null,
-      "settled_at": null,
-      "final_score": null,
-      "potential_payout": 1.11
+      "status": "GAGNE",
+      "payout": 1.11,
+      "profit": 0.61,
+      "settled_at": "2027-01-01T10:30:30Z",
+      "final_score": "110-135",
+      "potential_payout": 1.11,
+      "settled_odd": 2.22
     },
     "combo_20261231": {
       "id": "combo_20261231",
@@ -5547,8 +5572,8 @@
           "odd": 1.19,
           "estimated": false,
           "headline": "Atlanta Hawks : 9V-7D à domicile, forme DVDDV contre DDDDD pour Milwaukee Bucks",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "128-111"
         },
         {
           "event_id": "66abf40b523ff6a4121e1f6b3576635e",
@@ -5567,8 +5592,8 @@
           "odd": 1.17,
           "estimated": false,
           "headline": "Cleveland Cavaliers : 10V-8D à domicile, forme VVVVD contre DVDDD pour Los Angeles Clippers",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "135-123"
         },
         {
           "event_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -5587,18 +5612,67 @@
           "odd": 1.25,
           "estimated": false,
           "headline": "San Antonio Spurs : 16V-3D à l'extérieur, forme VVVVV contre VVVVV pour Charlotte Hornets",
-          "status": "EN_ATTENTE",
-          "final_score": null
+          "status": "GAGNE",
+          "final_score": "93-115"
         }
       ],
       "stake": 0.5,
       "placed_at": "2026-12-31T10:39:16Z",
+      "status": "GAGNE",
+      "payout": 0.87,
+      "profit": 0.37,
+      "settled_at": "2027-01-01T10:30:30Z",
+      "final_score": "128-111 · 135-123 · 93-115",
+      "potential_payout": 0.87,
+      "settled_odd": 1.74
+    },
+    "13207f9928ae7f8b9c7649a7cd22d9db_team_totals_everton-over_+0.5": {
+      "id": "13207f9928ae7f8b9c7649a7cd22d9db_team_totals_everton-over_+0.5",
+      "kind": "SIMPLE",
+      "label": "Leeds United vs Everton · Everton : plus de 0.5 but",
+      "sport": "Football",
+      "competition": "Premier League",
+      "match": "Leeds United vs Everton",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "market": "team_totals",
+      "market_label": "Buts d'une équipe",
+      "selection": "Everton : plus de 0.5 but",
+      "odd": 1.42,
+      "estimated": true,
+      "profile": "SAFE",
+      "score": 45,
+      "fair_prob": 0.6358,
+      "ev": -0.0575,
+      "headline": "Everton marque 0,9 buts/match, Leeds United en encaisse 0,7",
+      "legs": [
+        {
+          "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
+          "sport_key": "soccer_epl",
+          "sport": "Football",
+          "competition": "Premier League",
+          "home": "Leeds United",
+          "away": "Everton",
+          "match": "Leeds United vs Everton",
+          "kickoff": "2027-01-01T20:00:00Z",
+          "market": "team_totals",
+          "market_label": "Buts d'une équipe",
+          "outcome_name": "Everton Over",
+          "point": 0.5,
+          "selection": "Everton : plus de 0.5 but",
+          "odd": 1.42,
+          "estimated": true,
+          "status": "EN_ATTENTE",
+          "final_score": null
+        }
+      ],
+      "stake": 0.53,
+      "placed_at": "2027-01-01T10:30:30Z",
       "status": "EN_ATTENTE",
       "payout": null,
       "profit": null,
       "settled_at": null,
       "final_score": null,
-      "potential_payout": 0.87
+      "potential_payout": 0.75
     }
   }
 }

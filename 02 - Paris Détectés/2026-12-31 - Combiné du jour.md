@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.12
 probabilite_reelle: 47.18
 ev_percent: -17.91
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.37
 type: pari
 id: combo_20261231
 type_marche: combo
@@ -22,6 +22,8 @@ bankroll_reference: 4.27
 detecte_le: 2026-12-31T11:39
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, combine, profil/combine]
+score_final: 128-111 · 135-123 · 93-115
+regle_le: 2027-01-01T11:30
 ---
 
 # 🧩 Combiné du jour — 31/12/2026
@@ -43,7 +45,8 @@ EV -17.9 % : les marges de chaque sélection se multiplient dans un combiné.
 
 ## Résultat
 
-En attente : réglé automatiquement par `auto_settle` (scores ESPN).
+> [!success] Réglé automatiquement le 01/01/2027 à 11:30
+> ✅ Gagné · score final 128-111 · 135-123 · 93-115 · profit **+0.37 €**
 
 ## Notes personnelles
 

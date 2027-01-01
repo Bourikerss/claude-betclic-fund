@@ -12,8 +12,8 @@ fair_odd_pinnacle: 2.343
 probabilite_reelle: 42.68
 ev_percent: -5.26
 mise_recommandee: 0.5
-statut: EN_ATTENTE
-profit: 0
+statut: GAGNE
+profit: 0.61
 type: pari
 id: d1a909f847c9085dbe2bc5f154f47fe5_h2h_orlando-magic
 type_marche: h2h
@@ -37,6 +37,8 @@ sport_key: basketball_nba
 event_id: d1a909f847c9085dbe2bc5f154f47fe5
 liens: ['[[Basketball]]', '[[NBA]]']
 tags: [pari, basketball, profil/sweet_spot]
+score_final: 110-135
+regle_le: 2027-01-01T11:30
 ---
 
 # 🎯 SWEET SPOT — Indiana Pacers vs Orlando Magic : Orlando Magic
@@ -111,6 +113,9 @@ tags: [pari, basketball, profil/sweet_spot]
 
 ## Historique des cotes
 - 31/12 11:39 — Betclic **2.22** · fair 2.343 · EV -5.26 %
+
+> [!success] Réglé automatiquement le 01/01/2027 à 11:30
+> ✅ Gagné · score final 110-135 · profit **+0.61 €**
 
 ## Suivi
 
